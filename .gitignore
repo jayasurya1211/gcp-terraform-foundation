@@ -1,3 +1,11 @@
 .terraform/
 *.tfstate*
 *.tfvars
+!terraform.tfvars.example
+*.pem
+*-key.json
+*credentials*.json
+.env
+crash.log
+override.tf
+override.tf.json
